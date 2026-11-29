@@ -55,15 +55,15 @@ ol {
 .content {
   display: flex;
   align-items: flex-end;
-  gap: 32px;
-  inline-size: 1142px;
+  gap: 30px;
+  inline-size: 1140px;
 }
 
 .result__video-container {
   position: relative;
-  inline-size: 712px;
+  inline-size: 711px;
   block-size: 386px;
-  margin-block-end: 16px;
+  margin-block-end: 11px;
 }
 
 .result__video {
@@ -71,6 +71,7 @@ ol {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
+  object-position: center;
 }
 
 .search-form {
@@ -85,22 +86,22 @@ ol {
   justify-content: space-between;
   flex-grow: 1;
   align-self: stretch;
-  gap: 24px;
+  gap: 26px;
 }
 
 .content__list-container {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  block-size: 300px;
+  gap: 30px;
+  block-size: 298px;
   overflow-y: auto;
 }
 
 .content__list {
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 34px;
 }
 
 .content__list-item {
@@ -110,7 +111,8 @@ ol {
 .content__video-card {
   display: flex;
   align-items: flex-start;
-  gap: 16px;
+  justify-content: space-between;
+  gap: 10px;
 }
 
 .content__video-card-description-container {
@@ -121,7 +123,7 @@ ol {
 .content__video-card-thumbnail {
   inline-size: 194px;
   min-inline-size: 194px;
-  block-size: 104px;
+  block-size: 103px;
   object-fit: cover;
   object-position: center;
 }
